@@ -1,0 +1,86 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0ff;
+}
+
+#game-container {
+    width: 90%;
+    max-width: 600px;
+    border: 5px solid #ff69b4; /* メイド喫茶らしいピンク */
+    background-color: #ffffff;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 情報パネル */
+#info-panel {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    border-bottom: 2px dashed pink;
+}
+
+/* 通行人が流れる道路 */
+#street {
+    height: 100px;
+    border-bottom: 2px solid gray;
+    position: relative;
+    overflow: hidden; /* 通行人が画面外に出るように */
+    margin-bottom: 10px;
+}
+
+/* 通行人の基本スタイル */
+.passerby {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    font-size: 10px;
+    background-color: #add8e6; /* 水色のアイコン */
+    border-radius: 5px;
+    cursor: default;
+    bottom: 0; /* 道路に立たせる */
+    transition: transform 0.1s; /* アニメーション用 */
+}
+
+/* アピールゲージ */
+.appeal-bar {
+    position: absolute;
+    top: -5px;
+    left: 0;
+    height: 3px;
+    background-color: limegreen;
+    width: 0%;
+}
+
+/* メイドとボタン */
+#maid-area {
+    text-align: center;
+    padding-top: 20px;
+}
+
+#maid-character {
+    font-size: 24px;
+    color: #ff1493;
+    margin-bottom: 10px;
+}
+
+#frifuri-button {
+    padding: 15px 30px;
+    font-size: 20px;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
